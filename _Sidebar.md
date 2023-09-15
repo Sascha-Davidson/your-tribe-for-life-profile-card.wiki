@@ -10,8 +10,8 @@
 
 ## 🔃 Development Life Cycle
 
-[🔍 Analyse](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/analyse)  
-[🎨 Ontwerp](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/ontwerp)  
-[🏗️ Bouw](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/bouw)  
-[🌍 Integratie](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/integratie)  
-[🧪 Test](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/test)  
+[🔍 Analyse](https://github.com/Sascha-davidson/your-tribe-for-life-profile-card/wiki/analyse)  
+[🎨 Ontwerp](https://github.com/Sascha-davidson/your-tribe-for-life-profile-card/wiki/ontwerp)  
+[🏗️ Bouw](https://github.com/Sascha-davidson/your-tribe-for-life-profile-card/wiki/bouw)  
+[🌍 Integratie](https://github.com/Sascha-davidson/your-tribe-for-life-profile-card/wiki/integratie)  
+[🧪 Test](https://github.com/Sascha-davidson/your-tribe-for-life-profile-card/wiki/test)  
