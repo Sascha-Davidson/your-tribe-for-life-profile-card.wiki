@@ -1,1 +1,1 @@
-1
+Ik heb tijdens dit project moeite gehad met het leren van sveltekit en prismic (vooral prismic begreep ik niet). Hierdoor heb ik niet de tijd genomen om een ontwerp te maken van een nieuwe visite kaartje. Nu vont ik dat mijn vorige visite kaartje niet verkeerd is, maar toch vind ik het jammer dat ik hier niet de tijd voor kon nemen.
