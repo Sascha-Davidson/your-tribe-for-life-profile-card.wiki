@@ -6,7 +6,7 @@
 </picture></a>
 </h1>
 
-[🏠 Start](https://github.com/luukbrauckmann/sprint-11-leertaak/wiki/home)  
+[🏠 Start](https://github.com/Sascha-davidson/your-tribe-for-life-profile-card/wiki/home)  
 
 ## 🔃 Development Life Cycle
 
