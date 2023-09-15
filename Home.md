@@ -1,1 +1,1 @@
-Welcome to the your-tribe-for-life-profile-card wiki!
+In dit project heb ik gewerkt met sveltekit en primsic. Het was wennen om met deze tools te werken en ik ben vaak opnieuw begonnen. Tijdens het project heb ik mijn document zo koppot gemaakt dat het mij een goed idee leek om de leertaak op nieuw te forken. Ik heb niet over na gedacht dat ik hierdoor mijn wiki verwijderd heb. Ik ga nu alsnog een documentatie maken, maar dan zonder dag bij dag ontwikkeling. 
