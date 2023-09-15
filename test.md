@@ -1,1 +1,3 @@
-1
+Ik heb veel errors gekregen tijdens het bouwen van mijn website. Ik ben ook vaak opnieuw begonnen, hierdoor leer ik het goed maar is het ook lastig om te kijken of het document goed werkt. 
+
+Ik heb samen met een klasgenote elkaars repo gedownload zodat we konden testen of de website op elkaar apparaat werkt, dit was gelukkig het geval. Door dit te testen konden we niet alleen zien dat het document op andere apparaten werkt maak ook hoe de website op een verschillende computer er uit zien/werkt. 
